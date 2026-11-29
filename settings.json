@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "247Botmc",
+    "username": "247Botmcb",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "Eyeeush.aternos.me",
-    "port": 19132,
+    "ip": "Eyeush-fehZ.aternos.me",
+    "port": 30187,
     "version": "",
     "try-creative": false
   },
